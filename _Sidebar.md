@@ -1,3 +1,3 @@
-Contents:
+# Contents:
 
-* [Home](https://github.com/keichanrainbows/Parliamentary-Debate-Notes/wiki)
+## * [Home](https://github.com/keichanrainbows/Parliamentary-Debate-Notes/wiki)
