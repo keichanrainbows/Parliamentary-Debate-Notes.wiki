@@ -1,4 +1,5 @@
 # Debate 101
+Current version: 1.2
 
 *This guide assumes that you already know shit about parli debating... if you don't, learn it first. This ain't gon make sense if you don't know shit.*
 
